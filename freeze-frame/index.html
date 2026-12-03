@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#181033">
+<title>Classroom Freeze Frame · EduSPARK</title>
+<link rel="icon" href="assets/camera.webp">
+<link rel="stylesheet" href="style.css">
+<script src="evidence.js" defer></script>
+<script src="game.js" defer></script>
+<script src="bridge.js" defer></script>
+</head>
+<body>
+<header class="top">
+ <button id="home" class="brand" aria-label="EduSPARK home"><b>✦</b> Edu<span>SPARK</span></button>
+ <span class="collection">THE GREAT STATIONERY CASE</span>
+ <div class="tools">
+  <button id="audio" aria-label="Toggle audio" title="Toggle audio"></button>
+  <button id="project" aria-pressed="false">Project Mode</button>
+  <button id="full">Full Screen</button>
+  <button id="teacher" aria-expanded="false">Teacher ▾</button>
+ </div>
+</header>
+<main id="app" tabindex="-1"></main>
+<section id="teacherPanel" class="teacherPanel glass" aria-label="Teacher controls" hidden></section>
+<div id="announce" class="sr" role="status" aria-live="polite"></div>
+<noscript>This game requires JavaScript.</noscript>
+</body>
+</html>

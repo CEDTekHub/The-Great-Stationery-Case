@@ -1,0 +1,66 @@
+@font-face{font-family:Comic;src:url(assets/ComicNeue-Bold.ttf) format("truetype");font-weight:700;font-display:swap}
+:root{color-scheme:dark;--gold:#ffdc6d;--cyan:#9af6ff;--ink:#fff7ff;--muted:#dac7f4;--border:#bea0f468;--gutter:clamp(13px,4vw,73px);--header:61px}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:#160e2f;color:var(--ink);font:700 18px Comic,"Comic Sans MS",sans-serif}
+button,a{font:inherit}
+button{color:inherit;cursor:pointer;border:1px solid var(--border);background:#302051;border-radius:13px;padding:7px 12px;min-width:44px;min-height:44px;touch-action:manipulation}
+button:hover{background:#54357e}
+button:focus-visible,a:focus-visible,iframe:focus-visible{outline:3px solid #a3f8ff;outline-offset:2px}
+button[aria-pressed=true]{border-color:#78e5f9;background:#1d4660}
+img{max-width:100%;user-select:none;-webkit-user-drag:none}
+[hidden]{display:none!important}
+h1,h2,p{margin:0}
+.top{height:var(--header);padding-inline:var(--gutter);display:flex;align-items:center;gap:14px;border-bottom:1px solid var(--border);background:#150d2d}
+.brand{display:flex;align-items:center;min-height:44px;gap:4px;white-space:nowrap;font-size:25px;text-decoration:none;color:inherit}
+.brand span{color:var(--gold)}
+.brand span:last-child{margin-left:-4px}
+.hubLabel{border-left:1px solid var(--border);padding-left:12px;color:var(--muted)}
+.top nav{display:flex;align-items:center;gap:7px;margin-left:auto}
+.top nav button{font-size:16px}
+.landing{display:grid;grid-template-rows:auto minmax(0,1fr);gap:14px;height:calc(100dvh - var(--header));padding:clamp(12px,2.35vh,29px) var(--gutter) clamp(14px,2.9vh,36px);background:linear-gradient(90deg,#1b1039ed,#2f1657cc 55%,#1a1039db),url(assets/room.webp) center/cover}
+.lesson{display:flex;align-items:center;gap:14px;text-shadow:0 4px 12px #1b1036}
+.lesson h1{flex:none;line-height:1}
+.titleCrest{display:block;width:auto;height:clamp(59px,9svh,98px);max-width:35vw;object-fit:contain;filter:drop-shadow(0 0 9px #a277ed55)}
+.lesson p{color:#f4eaff;font-size:clamp(16px,2.8vh,28px)}
+.lesson p span{color:var(--cyan);white-space:nowrap;margin-left:10px}
+.missionMap{display:grid;grid-template-columns:minmax(260px,.8fr) minmax(0,1.85fr);min-height:0;gap:clamp(12px,2.2vw,32px)}
+.missions{min-width:0;min-height:0;display:grid;grid-template-rows:auto minmax(0,1fr);gap:8px}
+.missions h2{color:var(--cyan);font-size:clamp(21px,3vh,31px)}
+.cards{display:grid;grid-template-rows:repeat(3,minmax(0,1fr));gap:9px;min-height:0}
+.card{display:grid;grid-template-columns:38% 1fr;align-items:center;gap:12px;text-align:left;padding:clamp(7px,1.3vh,16px);background:linear-gradient(135deg,#503a769d,#271747e8);border-radius:17px;box-shadow:inset 0 1px #fff2,0 7px 22px #110a2b75;min-height:0;position:relative;overflow:hidden}
+.card img{width:100%;height:100%;max-height:clamp(48px,12vh,142px);object-fit:contain;filter:drop-shadow(0 5px 5px #1c0c36)}
+.card strong{display:block;font-size:clamp(17px,2.7vh,33px);line-height:1.04}
+.card small{display:block;color:var(--muted);font-size:clamp(14px,2.15vh,23px);margin-top:6px}
+.card[aria-pressed=true]{background:linear-gradient(135deg,#524490,#231a4b);border-color:#c3fbff;box-shadow:inset 0 0 0 1px #9febff8a,0 0 19px #6cceff43}
+.showcase{display:grid;grid-template-rows:minmax(0,1fr) auto;gap:10px;padding:clamp(8px,1.4vh,17px);min-width:0;min-height:0;border:1px solid #d4aff990;border-radius:22px;background:linear-gradient(140deg,#624688bb,#25153eef);box-shadow:0 16px 38px #170b329a,inset 0 1px #fff3;backdrop-filter:blur(10px)}
+.preview{min-height:0;min-width:0;position:relative;display:grid;place-items:center;overflow:hidden;border-radius:15px;background:#150c2c;border:1px solid #ba9de368}
+.preview img{width:100%;height:100%;min-height:0;min-width:0;object-fit:contain;animation:appear .23s ease-out}
+@keyframes appear{from{opacity:.45;transform:scale(1.015)}to{opacity:1;transform:scale(1)}}
+.launch{display:flex;align-items:center;justify-content:space-between;gap:9px;padding:1px 3px 3px}
+.launchText h2{font-size:clamp(19px,3.1vh,36px);line-height:1.02}
+.launchText p{color:var(--muted);font-size:clamp(14px,2.15vh,22px);margin-top:4px}
+.actions{display:flex;justify-content:flex-end;align-items:center;gap:7px;white-space:nowrap}
+.actions button{font-size:clamp(16px,2.55vh,27px)}
+.gold{color:#29153a;background:linear-gradient(#fff0a9,#ffc84a);border-color:#fff3af;box-shadow:0 4px 0 #a45a2c}
+.gold:hover{background:#ffe17a}
+.gold span{font-size:.72em}
+#player,#player iframe{width:100%;height:100dvh;border:0;display:block;background:#160e2f}
+@media(max-width:1000px){.missionMap{grid-template-columns:minmax(200px,.8fr) minmax(0,1.65fr)}.launchText p{display:none}.actions button{padding-inline:8px}.hubLabel{display:none}}
+@media(orientation:portrait),(max-width:700px),(max-height:580px){.landing{height:auto}.missionMap{grid-template-columns:1fr}.cards{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto}.card{display:grid;grid-template-columns:1fr;grid-template-rows:55px auto;gap:3px;text-align:center;padding:7px}.card small{display:none}.preview{aspect-ratio:16/9}.top{gap:3px}.top nav{gap:3px}.top nav button{font-size:13px;padding-inline:5px}}
+@media(max-width:420px){.brand{font-size:17px}.top nav button{font-size:11px}.launch{flex-wrap:wrap}.actions{margin-left:auto}}
+@media(prefers-reduced-motion:reduce){.preview img{animation:none}}
+.cards{grid-template-rows:repeat(7,minmax(0,1fr));gap:7px}
+.card{padding:5px 11px;grid-template-columns:33% 1fr}
+.card img{max-height:clamp(37px,8.6vh,92px)}
+.card strong{font-size:clamp(16px,2.4vh,28px)}
+.card small{font-size:clamp(13px,1.95vh,20px);margin-top:3px}
+@media(orientation:portrait),(max-width:700px),(max-height:580px){.cards{grid-template-rows:auto}.card{grid-template-columns:1fr}.card img{max-height:54px}}
+
+
+.toolLinks{margin-left:auto}
+.toolLinks button{font-size:clamp(14px,2.35vh,23px);white-space:nowrap}
+@media(max-width:900px){.lesson{flex-wrap:wrap}.toolLinks{margin-left:0}}
+.hubProject{--gutter:clamp(9px,1.6vw,35px);--header:49px}
+.hubProject .landing{padding-block:9px;gap:9px}
+.hubProject .missionMap{grid-template-columns:minmax(240px,.65fr) minmax(0,1.85fr)}
+@media(orientation:portrait),(max-width:700px),(max-height:580px){.hubProject .missionMap{grid-template-columns:1fr}}
